@@ -56,11 +56,11 @@ https://www.facebook.com/pages/create
 
 > **¿Te sale primero un cuadro que pregunta qué opción es mejor para ti?** A algunas cuentas Facebook les muestra antes dos cuadros (a veces en inglés). Si no te salen, sigue abajo.
 >
-> 1. En el cuadro **"Crear"** (*Create*), elige **"Página pública"** (*Public Page*) y toca **"Siguiente"** (*Next*). **No** elijas "Mejorar tu perfil actual" (*Upgrade your existing profile*): esa opción cambia tu perfil personal y no crea una página.
+> **Cuadro 1.** En el cuadro **"Crear"** (*Create*), elige **"Página pública"** (*Public Page*) y toca **"Siguiente"** (*Next*). **No** elijas "Mejorar tu perfil actual" (*Upgrade your existing profile*): esa opción cambia tu perfil personal y no crea una página.
 >
 > ![Elegir Página pública](img/crear-pagina/00a-elegir-pagina-publica.png)
 >
-> 2. En el cuadro **"Crear una página nueva"** (*Create new Page*), toca **"Empezar"** (*Get started*).
+> **Cuadro 2.** En el cuadro **"Crear una página nueva"** (*Create new Page*), toca **"Empezar"** (*Get started*).
 >
 > ![Tocar Empezar](img/crear-pagina/00b-empezar.png)
 
