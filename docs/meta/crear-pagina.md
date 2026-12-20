@@ -2,13 +2,13 @@
 
 Guía para crear una **página de Facebook** sin que Facebook se ponga estricto contigo. Vas despacio, un paso a la vez y mirando las fotos. Si una pantalla no se parece a la foto, no toques nada y pide ayuda.
 
-> En las fotos usamos de ejemplo una página llamada **Yalis Cookies**. El número de teléfono y las personas que se ven son **de ejemplo**.
+> En las fotos usamos una página inventada, **Mi Panadería**. El nombre, el logo, la portada, el teléfono, las cuentas y las personas que se ven son **de ejemplo**. Las fotos del día 2 tienen Facebook en inglés: al lado de cada botón va lo que quiere decir en español.
 
 ---
 
 ## Antes de empezar
 
-**Qué vas a lograr:** una página de Facebook lista para usar, con nombre, categoría, descripción, foto de perfil y portada. Es el **día 1**. El día 2 son los ajustes de cuidado (ver más abajo).
+**Qué vas a lograr:** una página de Facebook lista para usar, con nombre, categoría, descripción, foto de perfil y portada. Es el **día 1**. El día 2 son los ajustes de cuidado (Parte 4).
 
 **Qué necesitas:**
 
@@ -31,7 +31,7 @@ Una página **no se arma en un solo día**. Se reparte así:
 | Día | Qué haces | Estado de la guía |
 |---|---|---|
 | **Día 1** | Crear la página con nombre, categoría y descripción. Subir foto de perfil y portada. **Sin** teléfono, WhatsApp ni ubicación. | Lista, con fotos (Partes 1 a 3) |
-| **Día 2** | Apagar las reseñas. Poner el género en "Información". Configurar el asistente de moderación. | Próximamente, con fotos |
+| **Día 2** | Apagar las reseñas. Poner el género en "Información". Configurar el asistente de moderación. | Lista, con fotos (Parte 4) |
 | **Después** | Crear el Instagram de la página, programar publicaciones en Meta Business Suite, meter la página al portfolio comercial (BM), conectar Instagram y página, y empezar a usarla con la cuenta de anuncios. | Próximamente. Los días de cada uno se definen al escribirlos |
 
 > **Regla de oro:** un día, una cosa. No hagas el día 2 el mismo día que el 1, aunque Facebook te deje.
@@ -149,13 +149,118 @@ Facebook te lleva a la página recién creada. A la izquierda ves el menú **"Ad
 
 ---
 
-## Día 2 (próximamente con fotos)
+## Parte 4. Día 2: los ajustes de cuidado
 
-Para el **día siguiente** (no el mismo día):
+Hazlo **al día siguiente**, no el mismo día que creaste la página. Son tres cosas y toman unos **15 minutos**:
 
-- Apagar las **reseñas** de la página, para no recibir malas calificaciones.
-- Poner el **género** en "Información".
-- Configurar el **asistente de moderación** para no recibir comentarios negativos.
+1. Apagar las **reseñas**, para no recibir malas calificaciones.
+2. Poner el **género** en "Información".
+3. Prender el **asistente de moderación**, para que los comentarios negativos queden escondidos.
+
+Entra a Facebook **como la página**, no como tu perfil personal. Si no sabes cómo, mira el primer paso.
+
+### 4.1 Apagar las reseñas
+
+**Qué son:** en una página de negocio, cualquiera puede marcar si la "recomienda" o "no la recomienda" y escribir por qué. Esas opiniones son **públicas** y **no se pueden borrar**. Por eso se apagan antes de que llegue la primera.
+
+**Paso 4.1.1.** Toca tu foto, **arriba a la derecha**. Se abre un menú con tus perfiles: el que está marcado en azul es con el que estás usando Facebook. Tiene que ser **la página**. Si no lo es, tócala para cambiar.
+
+![El menú de la foto con la página marcada](img/crear-pagina/d2-01-menu-foto.png)
+
+En el mismo menú, toca **"Settings & privacy"** (*Configuración y privacidad*).
+
+**Paso 4.1.2.** Toca **"Settings"** (*Configuración*).
+
+![Configuración y privacidad](img/crear-pagina/d2-02-configuracion-menu.png)
+
+**Paso 4.1.3.** Se abre la pantalla de ajustes. En el buscador de la izquierda, **"Search settings"** (*Buscar en la configuración*), escribe `reviews` (o `reseñas` si tu Facebook está en español).
+
+![La pantalla de ajustes](img/crear-pagina/d2-03-configuracion.png)
+
+**Paso 4.1.4.** Toca el primer resultado: **"Allow others to view and leave reviews on your Page?"** (*¿Dejar que otros vean y dejen reseñas en tu página?*).
+
+![Resultados de la búsqueda](img/crear-pagina/d2-04-buscar-reviews.png)
+
+**Paso 4.1.5.** Ese ajuste aparece marcado con un recuadro azul y el interruptor **azul** (prendido). Facebook avisa ahí mismo que las reseñas son públicas, cuentan para tu calificación y no se pueden borrar.
+
+![Las reseñas prendidas](img/crear-pagina/d2-05-resenas-prendidas.png)
+
+Toca el **interruptor**. Tiene que quedar **gris**: las reseñas quedaron apagadas.
+
+![Las reseñas apagadas](img/crear-pagina/d2-06-resenas-apagadas.png)
+
+### 4.2 Poner el género
+
+> El género **no está** en los ajustes: si lo buscas ahí, no aparece. Está en la página, en "Información".
+
+**Paso 4.2.1.** Abre tu página (toca su nombre arriba a la izquierda) y entra a la pestaña **"About"** (*Información*).
+
+![La pestaña Información de la página](img/crear-pagina/d2-07-informacion.png)
+
+**Paso 4.2.2.** En la lista de la izquierda, toca **"Personal details"** (*Datos personales*). Baja hasta **"Gender"** (*Género*) y elige una opción de la lista.
+
+- Deja **sin marcar** "Show on my profile" (*Mostrar en mi perfil*): así el género no se ve en la página.
+- Toca **"Save"** (*Guardar*).
+- La ciudad, el cumpleaños y la familia quedan **vacíos**, como el día 1.
+
+![El género en Datos personales](img/crear-pagina/d2-08-genero.png)
+
+### 4.3 Prender el asistente de moderación
+
+**Qué hace:** esconde solo los comentarios que cumplen las reglas que tú eliges (ofensivos, con links, de perfiles falsos, con ciertas palabras…). Un comentario escondido **no se borra**: lo ves tú y puedes mostrarlo cuando quieras.
+
+**Paso 4.3.1.** Abre tu página y toca **"Business Dashboard"** (*Panel para empresas*). En el menú de la izquierda, toca **"Moderation assist"** (*Asistente de moderación*), debajo de "Comments manager".
+
+> Tampoco aparece en el buscador de los ajustes: se entra por el panel.
+
+![El panel para empresas](img/crear-pagina/d2-09-panel.png)
+
+**Paso 4.3.2.** La primera vez sale una presentación. Toca **"Let's go"** (*Vamos*).
+
+![La presentación del asistente](img/crear-pagina/d2-10-asistente-inicio.png)
+
+Queda prendida la primera regla: esconder los comentarios **ofensivos** (*Comment is likely to be insensitive or offensive*).
+
+![El asistente prendido con la primera regla](img/crear-pagina/d2-11-asistente-prendido.png)
+
+**Paso 4.3.3.** Toca **"Add"** (*Agregar*) para sumar más reglas. Se suman de a una: eliges, confirmas y vuelves a tocar "Add".
+
+![Las reglas que se pueden elegir](img/crear-pagina/d2-12-elegir-reglas.png)
+
+Estas son las que usamos:
+
+| Regla en Facebook | Qué esconde |
+|---|---|
+| *Repeat offender* | Comentarios de gente a la que ya le denunciaron, borraron o escondieron 3 comentarios en el último mes |
+| *Insensitive comments* | Comentarios ofensivos (ya viene prendida) |
+| *No friends or followers* | Comentarios de perfiles sin amigos ni seguidores |
+| *Keywords in comments* | Comentarios con las palabras que tú eliges (paso siguiente) |
+| *Link in comment* | Comentarios con links, casi siempre spam o estafas |
+| *Image in comment* | Comentarios con fotos |
+| *New profile* | Comentarios de perfiles de una semana o menos |
+| *No profile picture* | Comentarios de perfiles sin foto |
+
+También está *Profanity in comments* (malas palabras): súmala si quieres.
+
+**Paso 4.3.4.** Para la regla de palabras, toca **"Keywords in comments"** y después **"Comment has certain keywords"** (*El comentario tiene ciertas palabras*). Facebook pide la lista en un archivo **CSV**.
+
+![La regla de palabras](img/crear-pagina/d2-13-palabras.png)
+
+Puedes usar nuestra lista, para páginas en **inglés**: [descargar palabras-moderacion.csv](archivos/palabras-moderacion.csv). Tiene una palabra o frase por línea: estafa (*scam*, *fraud*, *fake*), quejas de compra (*refund*, *never arrived*, *doesn't work*), ataques a la página (*paid review*, *bot*), copias baratas (*Temu*, *AliExpress*) y spam (*whatsapp*, *crypto*, *DM me*).
+
+> **¿Tu página es en otro idioma?** Arma la lista en el idioma de tus clientes, una palabra por línea, en un archivo `.csv`.
+
+> **Ojo:** palabras como *refund* o *doesn't work* también esconden preguntas de clientes reales. Igual conviene ponerlas: lo escondido lo ves tú y puedes mostrarlo.
+
+Toca **"Add to Moderation Assist"** (*Agregar al asistente*).
+
+**Paso 4.3.5.** Al final ves todas las reglas en la lista. Cada una se cambia o se quita con el lápiz de la derecha.
+
+![Las 8 reglas prendidas](img/crear-pagina/d2-14-reglas-final.png)
+
+> **Si con los anuncios ves que se esconden preguntas de gente real**, afloja las reglas de perfiles (*New profile*, *No profile picture*) o la de fotos.
+
+**Hasta aquí es el día 2.**
 
 Después vienen: crear el Instagram de la página, programar publicaciones en Meta Business Suite, meter la página al portfolio comercial (BM) y empezar a usarla con la cuenta de anuncios.
 
